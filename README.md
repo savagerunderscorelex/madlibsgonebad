@@ -7,6 +7,8 @@ Mad Libs Gone Mad is a website where you make mad libs through inputting nouns, 
 For the Athena Award 
 [![Athena Award Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Faward.athena.hackclub.com%2Fapi%2Fbadge)](https://award.athena.hackclub.com?utm_source=readme)
 
+![demo image](demo-image.png)
+
 ## Journey
 
 This is the quickest that I've ever completed a project, probably. I spent the last 2-3 weeks working mainly on this project. I even remember falling asleep during a field trip, and dreaming up a solution to one of the problems I had when coding the Javascript inputs because of how much I was working on it. I'm very proud of how this turned out, even though the CSS was extremely simple.
